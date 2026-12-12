@@ -2,7 +2,7 @@
 
 - Họ tên: Bùi Nguyên Dũng
 - MSSV: 2A202603587
-- Repo: https://github.com/Nesto08/K5-L3-DAY26-BuiNguyenDung-2A202603587-VLMVLA-AV
+- Repo: https://github.com/Nesto08/K5-L3-DAY26-BuiNguyenDung-2A202603587-AV
 
 Lấy số đo từ `src/av/results.json` và `src/av/results/*.csv`. Mọi kết quả là mô phỏng trên AI20K-AV-SIM (ToyVLM tiêm lỗi, người lái expert, giao thông kịch bản). Khi so sánh, ghi rõ **metric** (tới đích/5, va chạm/5, timeout/5, takeover/lần, reject sau hand-back, `takeover_frac`) và **điều kiện** (τ, thiết kế guard, độ trễ, cổng tuổi, `handback`, lúc ép, split tuning/eval). Mỗi tập có 5 seed, nên chênh một ca chưa phải bằng chứng mạnh.
 
